@@ -14,7 +14,7 @@
 
 [Getting Started](#getting-started) · [Limitations](#limitations) · [Build](#build) · [Support](#support) · [License](#license)
 
-Unofficial snap packaging for [Sping](https://github.com/LambdaBytes/sping).
+Unofficial snap packaging for [Sping](https://github.com/LambdaBytes/sping), a terminal tool for measuring network latency and packet loss.
 
 </div>
 
