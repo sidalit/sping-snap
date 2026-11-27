@@ -1,0 +1,50 @@
+name: sping
+base: core26
+version: '1.9.0'
+title: Sping
+icon: snap/gui/sping.png
+summary: Monitor ping latency, loss and connection quality
+description: |
+  Sping measures latency, packet loss and connection quality for one or
+  more destinations. It supports ICMP echo and TCP connect probes, with
+  live terminal views and JSON output.
+license: MIT
+grade: stable
+confinement: strict
+website: https://github.com/LambdaBytes/sping
+source-code:
+  - https://github.com/LambdaBytes/sping
+  - https://github.com/sidalit/sping-snap
+issues:
+  - https://github.com/LambdaBytes/sping/issues
+  - https://github.com/sidalit/sping-snap/issues
+contact: https://github.com/sidalit/sping-snap/issues
+
+platforms:
+  amd64:
+  arm64:
+
+apps:
+  sping:
+    command: bin/sping
+    completer: share/bash-completion/completions/sping
+    plugs:
+      - home
+      - network
+      - network-observe
+
+parts:
+  sping:
+    plugin: rust
+    source: https://github.com/LambdaBytes/sping.git
+    source-tag: v$SNAPCRAFT_PROJECT_VERSION
+    source-depth: 1
+    rust-channel: '1.92.0'
+    build-packages:
+      - build-essential
+    build-environment:
+      - SPING_ASSETS_DIR: $CRAFT_PART_BUILD/assets
+    override-build: |
+      craftctl default
+      install -Dm644 "$SPING_ASSETS_DIR/completions/sping.bash" "$CRAFT_PART_INSTALL/share/bash-completion/completions/sping"
+      install -Dm644 LICENSE "$CRAFT_PART_INSTALL/share/doc/sping/LICENSE"
