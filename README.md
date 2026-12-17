@@ -55,4 +55,4 @@ snapcraft pack
 
 ## License
 
-Snap packaging: [MIT](LICENSE).
+Snap packaging: [MIT](https://github.com/sidalit/sping-snap/blob/main/LICENSE).
