@@ -12,7 +12,7 @@
 [![Maintainer: sidaliteir](https://img.shields.io/badge/Maintainer-sidaliteir-2C8C3C?logo=snapcraft&logoColor=white)](https://snapcraft.io/publisher/sidaliteir)
 ![Architectures: amd64 and arm64](https://img.shields.io/badge/Architectures-amd64%20%7C%20arm64-2C8C3C?logo=linux&logoColor=white)
 
-[Getting Started](#getting-started) · [Limitations](#limitations) · [Build](#build) · [Support](#support) · [License](#license)
+[Getting Started](#getting-started) · [Configure](#configure) · [Limitations](#limitations) · [Build](#build) · [Support](#support) · [License](#license)
 
 Unofficial snap packaging for [Sping](https://github.com/LambdaBytes/sping), a terminal tool for measuring network latency and packet loss.
 
@@ -34,6 +34,10 @@ Use a TCP probe or connect the read-only network diagnostics interface.
 sping example.com --tcp 443 -c 4
 sudo snap connect sping:network-observe
 ```
+
+## Configure
+
+There are no `snap set` options.
 
 ## Limitations
 
