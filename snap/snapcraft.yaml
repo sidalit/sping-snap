@@ -39,7 +39,7 @@ parts:
     source: https://github.com/LambdaBytes/sping.git
     source-tag: v$SNAPCRAFT_PROJECT_VERSION
     source-depth: 1
-    rust-channel: '1.92.0'
+    rust-channel: stable
     build-packages:
       - build-essential
     build-environment:
