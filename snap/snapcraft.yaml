@@ -5,9 +5,26 @@ title: Sping
 icon: snap/gui/sping.png
 summary: Monitor ping latency, loss and connection quality
 description: |
-  Sping measures latency, packet loss and connection quality for one or
-  more destinations. It supports ICMP echo and TCP connect probes, with
-  live terminal views and JSON output.
+  Sping measures latency, packet loss and connection quality for one or more
+  destinations. It supports ICMP echo and TCP connect probes, with live
+  terminal views and JSON output.
+
+  **Getting started**
+
+  Probe a TCP port, or ping one or more hosts:
+
+     sping example.com --tcp 443
+     sping example.com
+     sping 192.168.1.1 example.com
+
+  **Access**
+
+  For network diagnostics, run:
+
+     sudo snap connect sping:network-observe
+
+  Ping also depends on the settings of your system. If it is not allowed for
+  your user, use the TCP probe.
 license: MIT
 grade: stable
 confinement: strict
